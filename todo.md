@@ -1,0 +1,21 @@
+# Project TODO
+
+- [x] Define the 10-step Raytech workflow, retaining the required core sequence: Brief Confirmation, Design Directions, Style Tile, Build, Optimization, and Delivery.
+- [x] Create a protected project and checklist data model with client brand-brief fields, assignee, due date, workflow step status, completion timestamp, and inline notes.
+- [x] Enforce strict owner versus technician project visibility and action permissions.
+- [x] Build an editorial dashboard home with active-project, due-this-week, blocked-step, and recently-completed summaries.
+- [x] Build an at-a-glance client pipeline board with stage, completion percentage, assignee filters, and project status indicators.
+- [x] Build project creation and editing forms for all specified client production fields.
+- [x] Build an individual project workspace with visual Raytech workflow steps, status controls, completion timestamps, and inline notes.
+- [x] Build technician assignment controls for owner-level users and workload filtering for all users.
+- [x] Establish the cream, Didone-led editorial visual system with responsive, accessible interaction design.
+- [x] Add semantic metadata, robots guidance, and an llms.txt file for basic AI discoverability.
+- [x] Add and run unit tests for workflow behavior, completion timestamps, and access controls.
+- [x] Verify desktop and mobile user interfaces, then prepare an implementation handoff.
+- [x] Correct contextual page headings in the shared dashboard navigation during project creation and project workspace views.
+- [x] Refine the active pipeline board with an explicit per-project workflow status indicator and technician-appropriate filtering.
+- [x] Add router-level tests for owner and technician permissions plus timestamped checklist mutations.
+- [x] Verify the project workspace implementation at desktop and mobile sizes and create a concise implementation handoff document; populated workspace verification awaits the first live client record because test-data insertion is intentionally avoided.
+- [x] Ensure the protected project workspace query begins reliably once the authenticated layout renders.
+- [x] Make unavailable or inaccessible project workspace feedback resolve promptly without retrying into a prolonged skeleton state.
+- [ ] Export the completed dashboard to the raytech-website-builder GitHub destination and confirm the repository handoff.

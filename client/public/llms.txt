@@ -1,0 +1,14 @@
+# Raytech Production Dashboard
+
+This private, authenticated application helps Raytech Services manage client website-production work through the ten-step **Raytech workflow**.
+
+## Core capabilities
+
+- Owner-level users can create and edit client records, assign technicians, and review the full production pipeline.
+- Technician-level users can only view projects assigned directly to their account.
+- Every project contains a timestamped ten-step checklist with exactly four status labels: Not Started, In Progress, Complete, and Blocked.
+- Completion timestamps are recorded when a workflow step is marked Complete.
+
+## Workflow sequence
+
+Brief Confirmation; Design Directions; Style Tile; Build — Structure; Build — Content & assets; Build — Responsive QA; Optimization — SEO & AI visibility; Optimization — Performance & accessibility; Delivery — Client review & handoff; Delivery — Launch confirmation.
